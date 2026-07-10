@@ -43,9 +43,7 @@ To enhance the user experience, the application also fetches movie posters dynam
 
 - Build a content-based recommendation engine
 - Learn practical Machine Learning concepts
-- Implement NLP techniques
 - Understand similarity-based recommendation
-- Integrate external APIs
 - Deploy an interactive Streamlit application
 
 ---
